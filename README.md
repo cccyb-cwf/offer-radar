@@ -1,6 +1,8 @@
-# OfferRadar
+﻿# OfferRadar
 
 > 实习投递管理看板：把每一份投递都记下来，追踪进度，分析转化率。
+
+**在线预览：** https://offer-radar-mj7i.vercel.app/
 
 ## 功能
 
@@ -47,10 +49,10 @@ Vercel / Netlify 都可以：
 - Output Directory：`dist`
 - 其余保持默认
 
-部署完成后，把线上地址填到这里：
+已部署到 Vercel，推送到 main 分支后会自动重新部署：
 
-- 线上地址：待补充
-- GitHub 仓库：待补充
+- 线上地址：https://offer-radar-mj7i.vercel.app/
+- GitHub 仓库：https://github.com/cccyb-cwf/offer-radar
 
 ## 目录结构
 
